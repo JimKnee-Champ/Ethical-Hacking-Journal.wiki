@@ -4,7 +4,7 @@ Class Topics
 
 
 
-* Class Work
+Class Work
 * [[Rules of Engagement]]
 * [[Passive Recon]]
 * [[Setting up Chrome Remote Desktop]]

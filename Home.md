@@ -8,11 +8,13 @@ Class Topics
 
 
 Class Work
+* Week 1
 * [[Rules of Engagement]]
 * [[Passive Recon]]
 * [[Setting up Chrome Remote Desktop]]
 
 
+Chronological Journal
 * [[Week by Week]]
 
 

@@ -13,8 +13,8 @@ Class Work
 * [[Setting up Chrome Remote Desktop]]
 
 
-Week by Week
-* [[Week 1]]
+* [[Week by Week]]
+
 
 
 

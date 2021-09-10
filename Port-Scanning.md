@@ -19,11 +19,13 @@ Nmap does discovery with
 - a TCP SYN packet to port 443, 
 - a TCP ACK packet to port 80, 
 - and an ICMP timestamp request. 
+
 Then performs a 1,000 port scan
 NMAP has an option to do host discovery without a full port scan
 -sn  will only send pings and a few tcp packets to try and determine if a host is available
 -sS Syn Scan
 -T3 Normal timing
+
 Standard output (to monitor)
 Simple port mapping to a list of services
 nmap-services

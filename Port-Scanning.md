@@ -75,13 +75,4 @@ Nmap OS detection is bad.
 
 
 
-delimited by spaces
-for line in $(cat /etc/passwd); do echo $line; done //just lists 
-
-
-for line in $(cat /etc/passwd); do echo $line; done | cut -d ":" -f 1
-
-
-for line in $(cat /etc/passwd); do echo $line; done | grep devin | cut -d ":" -f 1
-
 

@@ -30,6 +30,51 @@ Standard output (to monitor)
 Simple port mapping to a list of services
 nmap-services
 
+(–sS) SYN Scan
+The SYN scan is the default scan option used by Nmap when no scan option is defined. 
+The SYN scan can also be intentionally initiated when the –sS option is set in the command string. 
+This scan initiates a TCP connection with the target but never completes the three-way handshake.
+
+AKA SYN Scan: It sends a SYN but does not send the final ACK
+
+(–sU) UDP Scan
+Unlike scanning TCP ports, UDP scans expect to receive replies back from systems that have the tested ports closed. 
+If the packet sent elicits a response from the target, then the port being probed is open. 
+If no response is received, then the port could be open or could be filtered by a device like a firewall. 
+Closed UDP ports can be identified by an ICMP response with a type 3 and code 3 response (port unreachable). 
+Ports that are confirmed to be filtered will have an ICMP response of type 3 with codes of 1, 2, 9, 10, or 13, indicating various unreachable errors
+
+Nmap port options
+(-p) <port ranges> (only scan specific ports)
+(-p-) scans all port numbers
+
+
+Host Discovery vs Port Scanning: 
+Recon has two goals: find live hosts, find ports and services on that host. 
+
+Arp Ping-Host Discovery
+on the local subnet, nmap will do arp (address resolution protocol) pings
+converts IP to MAC addresses with layer 2 broadcasts
+matches IPs to individual machines
+
+Port Scan only with NMAP
+separate host discovery and port scans
+to perform port scans without discovery: 
+(-Pn) no ping (aka no host discovery) option
+(-sL) use target list instead of discovery
+
+t4-5 scans are not permitted on the SEC335 network
+
+Identifying service on port is better than knowing the port is open
+
+
+(-sV) service detection
+
+Nmap OS detection is bad. 
+
+
+
+
 
 
 

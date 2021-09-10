@@ -4,6 +4,7 @@ Brendan Mckenna's Tech Journal
 Class Topics
 * [[Penetration Testing Guidelines]]
 * [[Passive Reconnaissance Tactics]]
+* [[Port Scanning]]
 
 
 

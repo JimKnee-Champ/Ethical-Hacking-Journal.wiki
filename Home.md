@@ -9,8 +9,11 @@ Class Topics
 
 Class Work
 * Week 1
+
 ** [[Passive Recon]]
+
 * Week 2
+
 ** [[Port Scanning]]
 
 Chronological Journal

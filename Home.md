@@ -16,6 +16,8 @@ Class Work
 * Week 2
 
 * [[Kali Ping Scripting and NMAP]]
+* [[Lab 2.2 Port scanning 2]]
+
 
 Chronological Journal
 * [[Week by Week]]

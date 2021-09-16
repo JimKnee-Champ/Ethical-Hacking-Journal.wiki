@@ -5,7 +5,7 @@ Class Topics
 * [[Penetration Testing Guidelines]]
 * [[Passive Reconnaissance Tactics]]
 * [[Port Scanning]]
-
+* [[Nmap Options]]
 
 
 Class Work

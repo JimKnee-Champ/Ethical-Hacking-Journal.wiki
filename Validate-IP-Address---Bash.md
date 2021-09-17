@@ -8,7 +8,8 @@
 //      if valid_ip IP_ADDRESS; then echo good; else echo bad; fi
 //
 
-'function valid_ip()
+'''
+function valid_ip()
 {
     local  ip=$1
     local  stat=1
@@ -23,4 +24,5 @@
         stat=$?
     fi
     return $stat
-}'
+}
+'''

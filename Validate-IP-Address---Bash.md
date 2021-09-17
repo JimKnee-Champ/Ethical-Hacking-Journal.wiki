@@ -7,6 +7,7 @@
 //   OR
 //      if valid_ip IP_ADDRESS; then echo good; else echo bad; fi
 //
+
 'function valid_ip()
 {
     local  ip=$1
@@ -22,22 +23,4 @@
         stat=$?
     fi
     return $stat
-}
-if [[ "$(basename $0 .sh)" == 'valid_ip' ]]; then
-    ips='
-        4.2.2.2
-        a.b.c.d
-        192.168.1.1
-        0.0.0.0
-        255.255.255.255
-        255.255.255.256
-        192.168.0.1
-        192.168.0
-        1234.123.123.123
-        '
-    for ip in $ips
-    do
-        if valid_ip $ip; then stat='good'; else stat='bad'; fi
-        printf "%-20s: %s\n" "$ip" "$stat"
-    done
-fi'
+}'

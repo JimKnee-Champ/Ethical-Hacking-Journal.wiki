@@ -73,6 +73,15 @@ Identifying service on port is better than knowing the port is open
 Nmap OS detection is bad. 
 
 
+for i in $(seq 2 50)
+fping 10.0.5.$i | grep "alive" | cut -d " " -f 1 >> sweep2.txt
+
+for i in $(seq 2 50)                             
+sudo nmap -sn --open 10.0.5.$i | grep 10.0.5 | cut -d " " -f 5 >> sweep3.txt
+
+for i in $(seq 2 50); do ping 10.0.5.$i | grep "64" | cut -d " " -f 4 >> sweep.txt; done
+
+
 
 
 

@@ -23,9 +23,6 @@
     fi
     return $stat
 }
-
-'# If run directly, execute some tests.'
-
 if [[ "$(basename $0 .sh)" == 'valid_ip' ]]; then
     ips='
         4.2.2.2

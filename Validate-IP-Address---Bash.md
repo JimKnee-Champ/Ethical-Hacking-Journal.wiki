@@ -23,8 +23,6 @@ function valid_ip()
     fi
     return $stat
 }
-
-# If run directly, execute some tests.
 if [[ "$(basename $0 .sh)" == 'valid_ip' ]]; then
     ips='
         4.2.2.2
@@ -42,4 +40,6 @@ if [[ "$(basename $0 .sh)" == 'valid_ip' ]]; then
         if valid_ip $ip; then stat='good'; else stat='bad'; fi
         printf "%-20s: %s\n" "$ip" "$stat"
     done
-fi`
+fi
+# If run directly, execute some tests.
+`

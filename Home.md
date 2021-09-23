@@ -20,6 +20,9 @@ Class Work
 
 * Week 3
 * [[Lab 2.1 Port Scanning 1]]
+* [[Activity 3.1 DNS Enumeration]]
+* [[Assignment 3.1 Powershell and DNS]]
+* [[Assignment 3.2 DNS uses TCP and UDP]]
 
 Chronological Journal
 * [[Week by Week]]

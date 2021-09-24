@@ -7,3 +7,4 @@
 "sudo nmap -sL 10.0.5.0/24 --dns-servers 10.0.5.22"" - lists targets while specifying a dns server. can add | grep "(" to get the responding ip addresses (and some extraneous bits)
 
 
+"dig axfr <nameserver> zonetransfer.me > textfile"; "dig axfr <nameserver2> zonetransfer.me >> textfile" - Transfers DNS information from the specified nameserver to the specified text file. This is done to ensure that if a DNS server is lost, the crucial data it stored is not, and something else can quickly be made to replace its service. It also provides many vectors for attack; as an unsecured protocol it essentially will list all hosts known to a server. 

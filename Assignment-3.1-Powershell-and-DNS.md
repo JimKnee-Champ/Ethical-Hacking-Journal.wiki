@@ -1,0 +1,1 @@
+https://github.com/JimKnee-Champ/Ethical-Hacking-Journal/blob/main/ResolveNetworkRangeDns.ps1

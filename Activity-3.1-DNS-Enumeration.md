@@ -12,3 +12,5 @@
 "dig axfr (nameserver2) zonetransfer.me >> textfile"
 
 Transfers DNS information from the specified nameserver to the specified text file. This is done to ensure that if a DNS server is lost, the crucial data it stored is not, and something else can quickly be made to replace its service. It also provides many vectors for attack; as an unsecured protocol it essentially will list all hosts known to a server. 
+
+cat zt.txt | awk {'print $1"\t\t\t"$5'} | grep -v ";" - Prints all data found with dig axfr that is correlated directly with a web server. Can somehow be further refined with "| grep - E" before the awk command, and changing the awk to {'print $1","$5'}. 

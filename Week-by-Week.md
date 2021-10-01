@@ -1,4 +1,4 @@
-Week 1
+[[Week 1]]
 
 -Installed chrome remote desktop 
 
@@ -6,7 +6,7 @@ Week 1
 
 -Work on Passive Recon against benjerry.com
 
-Week 2
+[[]Week 2]]
 9/10/2021
 
 -Worked on scripting, port scanning and host Discovery. 
@@ -19,7 +19,7 @@ Nmap was able to scan a port despite the port not being responsive to pings, due
 As Services are enabled on a system, it has to open ports in order to provide these services. enabling remote desktop opened port 3389, the default port for remote desktop functionality. Enabling file sharing opened more ports. 
 The more you search for with nmap, the longer it takes to provide you any information because it has to spend time gathering that information. This means that an extensive network scan could take an extremely long time if you wanted to be very thorough. 
 
-Week 3
+[[Week 3]]
 - Did a lot of scripting using powershell as well as bash. Learned more uses of nmap and how to make port scanning scripts manually, giving insight into how they function. 
 
 In activity 3.1, we learned how to involve DNS scanning into our scripts. using a dig axfr command gives us a list of hosts supported by the name server, which we used commands to sort into a file that would more easily be parsed by a tool as input. 

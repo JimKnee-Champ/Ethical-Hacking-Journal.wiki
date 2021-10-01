@@ -1,0 +1,1 @@
+RSmangler requires a line break at the end of the file. Very picky about input. No line breaks at the beginning of the file. 

@@ -6,7 +6,8 @@
 
 -Work on Passive Recon against benjerry.com
 
-[[]Week 2]]
+[[Week 2]]
+
 9/10/2021
 
 -Worked on scripting, port scanning and host Discovery. 

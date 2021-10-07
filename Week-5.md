@@ -1,0 +1,2 @@
+I am grateful that i learned how to make a secure password a year or two before i got my debit card. I go with a method that precludes my password form being guessed by tools like these. I couldnt find any evidence of my current passwords being vulnerable on their own rights, and I dont reuse them so often as I know other people that do (but there is of course some reuse) 
+I could improve by diversifying my passwords more across my accounts, but besides that I feel confident that my accounts are secure from having their passwords guessed/cracked. 

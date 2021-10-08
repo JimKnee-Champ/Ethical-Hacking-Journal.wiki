@@ -30,6 +30,10 @@ Class Work
 * Week 5
 * [[Lab 5-1 Password Guessing]]
 
+* Week 6
+* [[Lab 6-1 John the Ripper and Hashcat Password Cracking]]
+
+
 Chronological Journal
 * [[Week by Week]]
 

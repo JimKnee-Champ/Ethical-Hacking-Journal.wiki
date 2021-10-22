@@ -34,6 +34,8 @@ Class Work
 * Week 6
 * [[Lab 6-1 John the Ripper and Hashcat Password Cracking]]
 
+* Week 7
+* [[Lab 7.1 Exploiting Pipping]]
 
 Chronological Journal
 * [[Week by Week]]

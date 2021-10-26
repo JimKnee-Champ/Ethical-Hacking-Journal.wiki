@@ -7,6 +7,7 @@ Class Topics
 * [[Port Scanning]]
 * [[Nmap Options]]
 * [[Password List]]
+* [[SQL Notes]]
 
 
 Class Work

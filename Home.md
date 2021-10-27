@@ -37,6 +37,7 @@ Class Work
 
 * Week 7
 * [[Lab 7.1 Exploiting Pipping]]
+* [[Home Pentesting Lab]]
 
 Chronological Journal
 * [[Week by Week]]

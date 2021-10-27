@@ -9,3 +9,6 @@
 | joe.eastman  | adminAllanon  | ssh  | 10.0.5.20  |
 | devin.paden  | syschickens  | ssh  | 10.0.5.20  |
 | jim.hoag  | Maine2006  | ssh  | 10.0.5.20  |
+| peregrin.took | pippintook  | ssh | 10.0.5.25  |
+| root | pippintook | mysql |  10.0.5.25 |
+| admin | ???  | ssh/system | 10.0.5.25  |

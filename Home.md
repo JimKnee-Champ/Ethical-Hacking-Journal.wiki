@@ -39,6 +39,9 @@ Class Work
 * [[Lab 7.1 Exploiting Pipping]]
 * [[Home Pentesting Lab]]
 
+* Week 8
+* [[Lab 8.1 Weevely]]
+* [[Lab 8.2 Reverse Shells]]
 Chronological Journal
 * [[Week by Week]]
 

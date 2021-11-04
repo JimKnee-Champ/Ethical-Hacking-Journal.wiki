@@ -1,0 +1,1 @@
+Weevely is a useful tool that allows for web shells to act even on guarded systems. by encrypting the traffic, it becomes less clear that a webshell is present on the target system. 

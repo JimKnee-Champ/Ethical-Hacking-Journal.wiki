@@ -17,4 +17,10 @@ cd sqli-labs-php7
 
 nano sql-connections/db-creds.inc
 
-php -S 127.0.0.1:8090 -t . - this worked when i ran it within the "sqli-labs-php7" directory
+php -S 127.0.0.1:8090 -t . - this worked when i ran it within the "sqli-labs-php7" directory. Runs the Sql server so you can access it via a browser. 
+
+cd Less-1
+
+nano index.php
+
+Add the line "printf("<br>raw_sql: %s</br>",$sql);" beneath the $sql section that mentions select star from users where id equals dollar id limit 0,1, directly underneath the $row line. 

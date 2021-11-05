@@ -24,3 +24,7 @@ cd Less-1
 nano index.php
 
 Add the line "printf("<br>raw_sql: %s</br>",$sql);" beneath the $sql section that mentions select star from users where id equals dollar id limit 0,1, directly underneath the $row line. 
+
+To get the SQL server to have the proper databases for testing, youll need to click the "setup/reset databases for labs" link on the main page.
+
+

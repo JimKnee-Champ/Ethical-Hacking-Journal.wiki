@@ -45,7 +45,7 @@ Class Work
 
 * Week 9
 * [[Lab 9.1 SQLi Review]]
-* [[Lab 9.2 ]] 
+* [[Lab 9.2 Exploiting Gloin]] 
 
 Chronological Journal
 * [[Week by Week]]

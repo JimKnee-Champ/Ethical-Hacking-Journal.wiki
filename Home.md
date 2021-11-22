@@ -47,6 +47,11 @@ Class Work
 * [[Lab 9.1 SQLi Review]]
 * [[Lab 9.2 Exploiting Gloin]] 
 
+* Week 10
+* [[Lab 10.1 Linux Permission Vulnerabilities]]
+* [[Lab 10.2 Exploiting Nancurinir]]
+
+
 Chronological Journal
 * [[Week by Week]]
 

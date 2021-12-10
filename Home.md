@@ -51,6 +51,8 @@ Class Work
 * [[Lab 10.1 Linux Permission Vulnerabilities]]
 * [[Lab 10.2 Exploiting Nancurinir]]
 
+* Week 12
+* [[Pivoting]]
 
 Chronological Journal
 * [[Week by Week]]
